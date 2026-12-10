@@ -42,7 +42,7 @@ python3 -m http.server 8000
 
 ## انتشار در GitHub Pages
 
-بعد از ادغام تغییرات در شاخهٔ اصلی، از **Settings → Pages → Build and deployment → GitHub Actions** انتشار رو فعال کن. ورک‌فلو داخل `.github/workflows/pages.yml` سایت سبک این مخزن رو منتشر می‌کنه؛ بسته‌های بزرگ مستندات همچنان از Drive دریافت می‌شن.
+برای انتشار، در **Settings → Pages → Build and deployment** گزینهٔ **GitHub Actions** رو انتخاب کن؛ بعد از ادغام این تغییرات، ورک‌فلو داخل `.github/workflows/pages.yml` سایت سبک این مخزن رو منتشر می‌کنه. اگر Pages رو بعد از ادغام فعال کردی، از **Actions → Publish GitHub Pages → Run workflow** هم می‌تونی انتشار رو شروع کنی. بسته‌های بزرگ مستندات همچنان از Drive دریافت می‌شن.
 
 ## وضعیت محتوا
 
