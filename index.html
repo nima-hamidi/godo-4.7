@@ -22,6 +22,7 @@
       </button>
       <nav class="main-nav" id="mainNav" aria-label="ناوبری اصلی">
         <a href="#chapters">فصل‌ها</a>
+        <a href="docs/index.html">مستندات کامل آنلاین</a>
         <a href="#offline">نسخهٔ آفلاین</a>
         <a href="#about">دربارهٔ این پروژه</a>
         <a class="nav-cta" href="https://drive.google.com/drive/folders/19NGOBVHQSZGneexLd55rAArnf4z812rE" target="_blank" rel="noreferrer">رفتن به Google Drive <span aria-hidden="true">↗</span></a>
@@ -35,8 +36,8 @@
           <h1 id="hero-title">ساخت بازی رو<br><span>به زبان خودت</span> یاد بگیر.</h1>
           <p class="hero-lede">راهنمای رسمی گودو، این‌بار فارسی و راست‌چین؛ با همون ساختار و جزئیات نسخهٔ اصلی، ولی با لحنی خودمونی‌تر.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#chapters">بزن بریم سراغ فصل‌ها <span aria-hidden="true">←</span></a>
-            <a class="button button-quiet" href="#offline"><span class="download-icon" aria-hidden="true">↓</span> راهنمای دانلود آفلاین</a>
+            <a class="button button-primary" href="docs/index.html">خواندن مستندات کامل <span aria-hidden="true">←</span></a>
+            <a class="button button-quiet" href="#chapters"><span class="download-icon" aria-hidden="true">⌕</span> دیدن نقشهٔ فصل‌ها</a>
           </div>
           <div class="hero-meta"><span class="meta-pill">فارسی</span><span class="meta-pill">راست‌چین</span><span class="meta-pill meta-pill-outline">قابل استفاده بدون اینترنت</span></div>
         </div>
@@ -112,9 +113,9 @@
         <div class="offline-copy">
           <span class="section-kicker">یک بار دانلود، همیشه دم دست</span>
           <h2 id="offline-title">کل راهنما، <span>آفلاین</span>.</h2>
-          <p>بستهٔ کامل حدود ۴۳۰ مگابایته و چون از سقف ۱۲۸ مگابایتی این مخزن بزرگ‌تره، فایل‌های اصلی توی Google Drive نگه‌داری می‌شن؛ خود این سایت فقط فهرست مرتب و راهنمای دسترسیه.</p>
-          <a class="button button-light" href="https://drive.google.com/drive/folders/19NGOBVHQSZGneexLd55rAArnf4z812rE" target="_blank" rel="noreferrer">باز کردن پوشهٔ دانلود <span aria-hidden="true">↗</span></a>
-          <p class="offline-small">پوشه برای هرکسی که لینک رو داشته باشه قابل مشاهده‌ست؛ فایل‌ها رو لازم نیست اینجا دوباره بارگذاری کنی.</p>
+          <p>بستهٔ آفلاین حدود ۴۳۰ مگابایته و فایل‌های منبعش توی Drive می‌مونن تا تاریخچهٔ Git سنگین نشه. موقع انتشار، GitHub Actions همهٔ بخش‌ها رو از Drive می‌گیره، کنار هم باز می‌کنه و نسخهٔ کامل رو توی مسیر <code dir="ltr">/docs/</code> منتشر می‌کنه.</p>
+          <a class="button button-light" href="https://drive.google.com/drive/folders/19NGOBVHQSZGneexLd55rAArnf4z812rE" target="_blank" rel="noreferrer">دیدن فایل‌های منبع در Drive <span aria-hidden="true">↗</span></a>
+          <p class="offline-small">مخزن Git سبک می‌مونه؛ فایل‌های سایت برای انتشار از Drive خونده می‌شن. اگه خروجیِ بازشده از سقف ۱ گیگابایتی Pages بزرگ‌تر باشه، انتشار با پیام روشن متوقف می‌شه.</p>
         </div>
         <div class="offline-steps" aria-label="مراحل استفاده از نسخهٔ آفلاین">
           <div class="step"><span class="step-number">۱</span><div><strong>همهٔ فایل‌های ZIP رو بگیر</strong><small>اگه فقط یه بخش رو می‌خوای، همون بخش کافیه.</small></div></div>
@@ -129,7 +130,7 @@
         <div class="about-copy">
           <span class="section-kicker">دربارهٔ پروژه</span>
           <h2 id="about-title">مستندات رسمی، با فارسیِ روان‌تر.</h2>
-          <p>این یه ترجمهٔ جامعه‌محوره از مستندات Godot Engine 4.7ـه؛ پروژهٔ رسمی Godot نیست. اسم کلاس‌ها، کدها و APIها انگلیسی موندن تا با خود موتور یکی باشن. ممکنه بعضی جمله‌های ماشینی هنوز نیاز به بازبینی داشته باشن؛ نسخهٔ انگلیسی مرجع نهایی حساب می‌شه.</p>
+          <p>این یه پروژهٔ آموزشیِ جامعه‌محور و ترجمهٔ غیررسمی از مستندات Godot Engine 4.7ـه؛ وابسته به تیم Godot نیست و از طرفش تأیید نشده. اسم کلاس‌ها، کدها و APIها انگلیسی موندن تا با خود موتور یکی باشن. ممکنه بعضی جمله‌های ماشینی هنوز نیاز به بازبینی داشته باشن؛ نسخهٔ انگلیسی مرجع نهایی حساب می‌شه.</p>
           <div class="about-links"><a href="https://docs.godotengine.org/en/stable/index.html" target="_blank" rel="noreferrer">مستندات رسمی انگلیسی <span aria-hidden="true">↗</span></a><a href="CREDITS.md">اعتبار و مجوزها</a></div>
         </div>
       </section>

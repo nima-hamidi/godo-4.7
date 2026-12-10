@@ -1,4 +1,4 @@
-name: Publish GitHub Pages
+name: Publish Persian Godot Docs to GitHub Pages
 
 on:
   push:
@@ -9,6 +9,8 @@ on:
       - 'app.js'
       - 'CREDITS.md'
       - '.nojekyll'
+      - 'docs/index.html'
+      - 'scripts/**'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 
@@ -23,6 +25,7 @@ concurrency:
 
 jobs:
   publish:
+    timeout-minutes: 30
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -30,13 +33,11 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
-      - name: Prepare static site
-        run: |
-          mkdir -p _site
-          cp index.html styles.css app.js CREDITS.md .nojekyll _site/
+      - name: Download and assemble the full Persian docs from Google Drive
+        run: bash scripts/build-pages.sh _site
       - name: Set up Pages
         uses: actions/configure-pages@v5
-      - name: Upload Pages artifact
+      - name: Upload the assembled site
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
